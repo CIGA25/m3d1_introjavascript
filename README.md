@@ -2,6 +2,9 @@
 
 Este proyecto corresponde al primer desafío del **Módulo 3** del bootcamp de **Desarrollo Front-End**. El objetivo fundamental de este trabajo práctico fue realizar una primera aproximación al uso de **JavaScript** para manipular elementos del Modelo de Objetos del Documento (DOM) y responder a eventos generados por el usuario.
 
+## 🔗 Revisa aquí
+
+
 ## 🎯 Objetivos del Desafío
 * **Interacción con el DOM:** Utilizar selectores de JavaScript (`document.querySelector`) para capturar y modificar elementos HTML en tiempo real.
 * **Control de Eventos:** Implementar funciones vinculadas a eventos de clic (`onclick`) en botones de la interfaz.
