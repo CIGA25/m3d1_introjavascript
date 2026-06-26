@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1a1a1aed;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+}
+
+.card {
+    color: #1a1a1aed;
+    width: 220px;
+    height: 270px;
+    border-radius: 8px;
+    background: whitesmoke;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: all .2s ease;
+}
+
+.card:hover {
+    transform: scale(1.2);
+    box-shadow: 4px 4px 12px 0px #d40000;
+}
+
+.card .img-card {
+    height: 120px;
+    background-image: url("https://images.unsplash.com/photo-1615750173609-2fbf12fd1d2d?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center ;
+    border-radius: 4px;
+}
+
+.card input {
+    width: 80%;
+    border-radius: 5px;
+    border: none;
+    padding: 3px 10px
+}
+
+.card button {
+    background: #d40000;
+    color: white;
+    border-radius: 4px;
+    padding: 4px 8px;
+}
+
+.total-section {
+    color: whitesmoke;
+    width: 320px;
+    padding: 35px;
+    box-sizing: border-box;
+}
+
+.total-section .color {
+    display: flex;
+}
+
+.total-section .color div {
+    margin-left: 10px;
+    width: 20px;
+    height: 20px;
+    background-color: black;
+    border-radius: 50%;
+    border: solid 1px;
+}
+
+.valor-total {
+    color: whitesmoke;
+    font-size: 24px;
+    font-weight: bold;
+}
