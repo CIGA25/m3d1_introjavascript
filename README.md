@@ -4,6 +4,7 @@ Este proyecto corresponde al primer desafío del **Módulo 3** del bootcamp de *
 
 ## 🔗 Revisa aquí
 
+https://ciga25.github.io/m3d1_introjavascript/
 
 ## 🎯 Objetivos del Desafío
 * **Interacción con el DOM:** Utilizar selectores de JavaScript (`document.querySelector`) para capturar y modificar elementos HTML en tiempo real.
